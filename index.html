@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="project.css" />
 <link rel="icon" type="image/x-icon" href="favicon.ico" />
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
@@ -333,12 +334,13 @@
   <div class="projects-grid">
 
     <div class="project-card fade-up">
+      <a href="projects/mir-platform.html" class="project-cover" tabindex="-1" aria-hidden="true"><img src="assets/projects/mir-platform/cover.svg" alt="" loading="lazy" width="1200" height="675" /></a>
       <div class="project-num">01</div>
-      <div class="project-title">Maintenance, Inventory &amp; Requisition Platform</div>
+      <div class="project-title"><a href="projects/mir-platform.html">Maintenance, Inventory &amp; Requisition Platform</a></div>
       <div class="project-desc">
-        Designed and built a full-stack system for running plant maintenance: machine and fault tracking, stores inventory, and store and purchase requisitions with approval workflows. Includes a typed REST API, configurable role-based permissions, server-enforced status workflows, and a tamper-proof audit trail.
+        Designing and building a full-stack system for running plant maintenance. Machines, spare parts, stores inventory, roles and the audit trail are live; faults and requisitions with approval workflows are next. A typed API, configurable role-based permissions and server-enforced workflow rules underpin it.
       </div>
-      <div class="project-metric">Full-stack · typed API · append-only audit log</div>
+      <div class="project-metric">In progress · full-stack · typed API</div>
       <div class="project-footer">
         <div class="project-stack">
           <span class="stack-tag">NestJS</span>
@@ -347,12 +349,14 @@
           <span class="stack-tag">React</span>
           <span class="stack-tag">Docker</span>
         </div>
+        <div class="project-links"><a href="projects/mir-platform.html" class="project-link case-link">case study</a></div>
       </div>
     </div>
 
     <div class="project-card fade-up" style="transition-delay:0.08s;">
+      <a href="projects/factory-erp.html" class="project-cover" tabindex="-1" aria-hidden="true"><img src="assets/projects/factory-erp/cover.svg" alt="" loading="lazy" width="1200" height="675" /></a>
       <div class="project-num">02</div>
-      <div class="project-title">Factory Production ERP — Ground-Up Rebuild</div>
+      <div class="project-title"><a href="projects/factory-erp.html">Factory Production ERP — Ground-Up Rebuild</a></div>
       <div class="project-desc">
         Rebuilding a manufacturer's production management system from scratch, covering order intake, CAD (DXF) drawing validation and CNC cut planning, cutting schedules, factory-floor execution, inventory, and dispatch. Taking over from an inherited codebase, with a focus on reliable data migration and a cleaner architecture.
       </div>
@@ -364,12 +368,14 @@
           <span class="stack-tag">Data Migration</span>
           <span class="stack-tag">Inventory</span>
         </div>
+        <div class="project-links"><a href="projects/factory-erp.html" class="project-link case-link">case study</a></div>
       </div>
     </div>
 
     <div class="project-card fade-up" style="transition-delay:0.16s;">
+      <a href="projects/payslate.html" class="project-cover" tabindex="-1" aria-hidden="true"><img src="assets/projects/payslate/cover.svg" alt="" loading="lazy" width="1200" height="675" /></a>
       <div class="project-num">03</div>
-      <div class="project-title">Payslate — Fintech Deployment Automation</div>
+      <div class="project-title"><a href="projects/payslate.html">Payslate — Fintech Deployment Automation</a></div>
       <div class="project-desc">
         Led DevOps for Payslate (payslate.com.ng), a payment collection app. Established CI/CD pipelines for rapid iteration, conducted PCI DSS, OWASP, and NDPR security assessments, and hardened the Linux server infrastructure against unauthorized access.
       </div>
@@ -380,13 +386,14 @@
           <span class="stack-tag">Linux</span>
           <span class="stack-tag">Security Audit</span>
         </div>
-        <a href="https://payslate.com.ng" target="_blank" class="project-link">View site</a>
+        <div class="project-links"><a href="projects/payslate.html" class="project-link case-link">case study</a> <a href="https://payslate.com.ng" target="_blank" class="project-link">View site</a></div>
       </div>
     </div>
 
     <div class="project-card fade-up" style="transition-delay:0.08s;">
+      <a href="projects/aws-multi-tier.html" class="project-cover" tabindex="-1" aria-hidden="true"><img src="assets/projects/aws-multi-tier/cover.svg" alt="" loading="lazy" width="1200" height="675" /></a>
       <div class="project-num">04</div>
-      <div class="project-title">AWS Multi-Tier Architecture</div>
+      <div class="project-title"><a href="projects/aws-multi-tier.html">AWS Multi-Tier Architecture</a></div>
       <div class="project-desc">
         Architected and deployed secure, scalable applications on AWS using best practices across compute, storage, networking, and databases. Designed VPCs with public/private subnets, Elastic Load Balancing, S3 static hosting, and fine-grained IAM with MFA enforcement.
       </div>
@@ -399,12 +406,14 @@
           <span class="stack-tag">IAM</span>
           <span class="stack-tag">ELB</span>
         </div>
+        <div class="project-links"><a href="projects/aws-multi-tier.html" class="project-link case-link">case study</a></div>
       </div>
     </div>
 
     <div class="project-card fade-up" style="transition-delay:0.16s;">
+      <a href="projects/dotmac-server-room.html" class="project-cover" tabindex="-1" aria-hidden="true"><img src="assets/projects/dotmac-server-room/cover.svg" alt="" loading="lazy" width="1200" height="675" /></a>
       <div class="project-num">05</div>
-      <div class="project-title">Dotmac Server Room Setup</div>
+      <div class="project-title"><a href="projects/dotmac-server-room.html">Dotmac Server Room Setup</a></div>
       <div class="project-desc">
         Directed end-to-end physical and logical infrastructure setup — physical rack installation, access control systems, network gear configuration, servers, and data protection. Ensured full compliance with industry standards from day one.
       </div>
@@ -415,13 +424,14 @@
           <span class="stack-tag">Network Config</span>
           <span class="stack-tag">Access Control</span>
         </div>
-        <a href="https://dotmac.ng" target="_blank" class="project-link">View company</a>
+        <div class="project-links"><a href="projects/dotmac-server-room.html" class="project-link case-link">case study</a> <a href="https://dotmac.ng" target="_blank" class="project-link">View company</a></div>
       </div>
     </div>
 
     <div class="project-card fade-up" style="transition-delay:0.24s;">
+      <a href="projects/beampay-migration.html" class="project-cover" tabindex="-1" aria-hidden="true"><img src="assets/projects/beampay-migration/cover.svg" alt="" loading="lazy" width="1200" height="675" /></a>
       <div class="project-num">06</div>
-      <div class="project-title">Beampay — AWS to DigitalOcean Migration</div>
+      <div class="project-title"><a href="projects/beampay-migration.html">Beampay — AWS to DigitalOcean Migration</a></div>
       <div class="project-desc">
         Led a full cloud migration for Beampay from AWS to DigitalOcean — improving performance and significantly cutting operational costs. Rebuilt CI/CD pipelines with Jenkins and Docker, achieving a 3× increase in deployment frequency and 75% reduction in downtime.
       </div>
@@ -433,7 +443,7 @@
           <span class="stack-tag">Jenkins</span>
           <span class="stack-tag">Docker</span>
         </div>
-        <a href="https://usebeampay.com" target="_blank" class="project-link">View site</a>
+        <div class="project-links"><a href="projects/beampay-migration.html" class="project-link case-link">case study</a> <a href="https://usebeampay.com" target="_blank" class="project-link">View site</a></div>
       </div>
     </div>
 
