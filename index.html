@@ -476,8 +476,9 @@
         <input type="text" name="name" placeholder="Your name" required />
         <input type="email" name="email" placeholder="Your email" required />
         <textarea name="message" placeholder="Tell me about your project or role..." required></textarea>
+        <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <button type="submit">send message →</button>
-        <div id="form-status">✓ Message sent! I'll be in touch soon.</div>
+        <div id="form-status" role="status" aria-live="polite"></div>
       </form>
     </div>
   </div>

@@ -607,6 +607,9 @@
     display: none;
     margin-top: 0.25rem;
   }
+  #form-status.error { color: #ff6b6b; }
+  #form-status a { color: inherit; }
+  .form-honey { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 
   /* ─── FOOTER ─── */
   footer {
