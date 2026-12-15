@@ -642,3 +642,254 @@
     .contact-wrapper { grid-template-columns: 1fr; gap: 2.5rem; }
     footer { padding: 1.5rem; flex-direction: column; gap: 0.5rem; text-align: center; }
   }
+
+  /* ═══════════════════════════════════════════════════════════
+     GLOSS LAYER: premium glass + sheen finish.
+     Overrides the base styles above; delete this block to revert.
+     ═══════════════════════════════════════════════════════════ */
+  :root {
+    --bg: #06080c;
+    --glass: linear-gradient(160deg, rgba(255,255,255,0.065) 0%, rgba(255,255,255,0.02) 45%, rgba(255,255,255,0.035) 100%);
+    --glass-strong: linear-gradient(160deg, rgba(255,255,255,0.09) 0%, rgba(255,255,255,0.03) 50%, rgba(255,255,255,0.05) 100%);
+    --glass-border: rgba(255,255,255,0.09);
+    --glass-highlight: inset 0 1px 0 rgba(255,255,255,0.10), inset 0 -1px 0 rgba(0,0,0,0.25);
+    --shadow-soft: 0 24px 60px -24px rgba(0,0,0,0.75), 0 2px 6px rgba(0,0,0,0.25);
+    --grad-accent: linear-gradient(110deg, #6dffd0 0%, #00e5a0 30%, #19b8ff 70%, #7c8bff 100%);
+    --grad-button: linear-gradient(180deg, #4dffc4 0%, #00e5a0 48%, #00c98c 52%, #00b884 100%);
+    --radius: 16px;
+    --radius-sm: 10px;
+  }
+
+  /* Ambient light behind everything */
+  body {
+    background:
+      radial-gradient(1100px 650px at 88% -8%, rgba(0,229,160,0.13), transparent 60%),
+      radial-gradient(900px 620px at -12% 28%, rgba(0,112,243,0.12), transparent 62%),
+      radial-gradient(900px 700px at 70% 75%, rgba(124,92,255,0.08), transparent 60%),
+      radial-gradient(700px 500px at 10% 105%, rgba(0,229,160,0.07), transparent 60%),
+      var(--bg);
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* Fine film grain for a printed, expensive feel */
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  section, footer, #home { z-index: 1; }
+  ::selection { background: rgba(0,229,160,0.3); color: #fff; }
+
+  /* Bands become translucent so the light shows through */
+  #about, #skills, #contact {
+    background: linear-gradient(180deg, rgba(255,255,255,0.025), rgba(255,255,255,0.008));
+    border-color: rgba(255,255,255,0.06);
+  }
+
+  /* ─── Nav: frosted glass bar ─── */
+  nav {
+    background: rgba(8,10,14,0.55);
+    backdrop-filter: blur(20px) saturate(160%);
+    -webkit-backdrop-filter: blur(20px) saturate(160%);
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    box-shadow: 0 1px 0 rgba(255,255,255,0.04), 0 10px 30px -15px rgba(0,0,0,0.6);
+  }
+  .nav-logo span, .footer-name span {
+    background: var(--grad-accent);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .nav-cta {
+    border-radius: 999px;
+    border-color: rgba(0,229,160,0.55);
+    background: rgba(0,229,160,0.06);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 0 0 0 rgba(0,229,160,0);
+    transition: background 0.25s, color 0.25s, box-shadow 0.25s;
+  }
+  .nav-cta:hover { background: var(--accent); color: #04110c; box-shadow: 0 0 24px rgba(0,229,160,0.35); }
+  .mobile-menu {
+    background: rgba(10,12,16,0.85);
+    backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  }
+  .menu-btn { border-radius: var(--radius-sm); }
+
+  /* ─── Headline ─── */
+  h1 { text-shadow: 0 2px 40px rgba(0,229,160,0.08); }
+  h1 .outline {
+    background: var(--grad-accent);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 0;
+    filter: drop-shadow(0 6px 24px rgba(0,229,160,0.18));
+  }
+  h2 {
+    background: linear-gradient(180deg, #ffffff 0%, #c9d1df 100%);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  #home::before {
+    width: 820px; height: 820px;
+    background: radial-gradient(circle, rgba(0,229,160,0.12) 0%, rgba(25,184,255,0.05) 40%, transparent 70%);
+    filter: blur(10px);
+  }
+
+  /* ─── Glossy buttons with a sheen sweep ─── */
+  .btn-primary, form button {
+    position: relative;
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--grad-button);
+    color: #03120c;
+    box-shadow:
+      inset 0 1px 0 rgba(255,255,255,0.55),
+      inset 0 -2px 6px rgba(0,80,55,0.35),
+      0 10px 28px -8px rgba(0,229,160,0.55);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.2s;
+  }
+  .btn-primary::after, form button::after {
+    content: '';
+    position: absolute;
+    top: 0; left: -75%;
+    width: 50%; height: 100%;
+    background: linear-gradient(100deg, transparent, rgba(255,255,255,0.55), transparent);
+    transform: skewX(-20deg);
+    transition: left 0.7s ease;
+    pointer-events: none;
+  }
+  .btn-primary:hover, form button:hover:not(:disabled) {
+    opacity: 1;
+    transform: translateY(-2px);
+    box-shadow:
+      inset 0 1px 0 rgba(255,255,255,0.6),
+      inset 0 -2px 6px rgba(0,80,55,0.35),
+      0 16px 36px -8px rgba(0,229,160,0.7);
+  }
+  .btn-primary:hover::after, form button:hover:not(:disabled)::after { left: 125%; }
+  form button:disabled { cursor: default; }
+  .btn-ghost {
+    border-radius: 999px;
+    background: var(--glass);
+    border-color: var(--glass-border);
+    color: var(--text);
+    box-shadow: var(--glass-highlight);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  }
+  .btn-ghost:hover { border-color: rgba(255,255,255,0.22); background: var(--glass-strong); }
+
+  /* ─── Glass surfaces ─── */
+  .project-card, .skill-card, .stat-card, .cert-card, .photo-badge {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius);
+    box-shadow: var(--glass-highlight), var(--shadow-soft);
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+  }
+  .project-card, .skill-card {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.35s cubic-bezier(.2,.7,.2,1), border-color 0.3s, box-shadow 0.35s;
+  }
+  /* Soft specular reflection across the top of each card */
+  .project-card::after, .stat-card::after, .cert-card::after {
+    content: '';
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 55%;
+    border-radius: inherit;
+    background: linear-gradient(180deg, rgba(255,255,255,0.05), transparent);
+    pointer-events: none;
+  }
+  .stat-card, .cert-card { position: relative; overflow: hidden; }
+  .project-card:hover, .skill-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(0,229,160,0.35);
+    box-shadow:
+      var(--glass-highlight),
+      0 30px 70px -25px rgba(0,0,0,0.85),
+      0 0 0 1px rgba(0,229,160,0.08),
+      0 18px 50px -20px rgba(0,229,160,0.28);
+  }
+  .skill-card::before {
+    height: 1px;
+    background: var(--grad-accent);
+  }
+  .stat-card-num span, .photo-badge-num {
+    background: var(--grad-accent);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .photo-badge { border-radius: 14px; }
+
+  /* Photos: rounded, lifted, with a glass rim */
+  .photo-card-main, .photo-card-back {
+    border-radius: 22px;
+    border: 1px solid rgba(255,255,255,0.14);
+    box-shadow: 0 40px 80px -30px rgba(0,0,0,0.9), 0 0 0 6px rgba(255,255,255,0.025), 0 20px 60px -30px rgba(0,229,160,0.35);
+  }
+  .photo-card-main::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(155deg, rgba(255,255,255,0.14) 0%, transparent 35%);
+    pointer-events: none;
+  }
+
+  /* ─── Pills and chips ─── */
+  .project-metric, .exp-type {
+    border-radius: 999px;
+    background: linear-gradient(180deg, rgba(0,229,160,0.16), rgba(0,229,160,0.07));
+    border-color: rgba(0,229,160,0.28);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
+    padding-left: 0.75rem; padding-right: 0.75rem;
+  }
+  .skill-tag, .exp-tag {
+    border-radius: 999px;
+    background: rgba(255,255,255,0.04);
+    border-color: rgba(255,255,255,0.08);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.05);
+  }
+  .project-footer { border-top-color: rgba(255,255,255,0.07); }
+  .stack-tag { color: var(--text-muted); }
+
+  /* ─── Experience timeline: hairlines that fade at the edges ─── */
+  .exp-item, .exp-item:first-child { border-color: transparent; }
+  .exp-item::after, .exp-item:first-child::before {
+    content: '';
+    position: absolute; left: 0; right: 0; height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1) 20%, rgba(255,255,255,0.1) 80%, transparent);
+  }
+  .exp-item::after { bottom: -1px; }
+  .exp-item:first-child::before { top: -1px; }
+
+  /* ─── Contact ─── */
+  .contact-link-icon {
+    border-radius: 10px;
+    background: var(--glass);
+    border-color: var(--glass-border);
+    box-shadow: var(--glass-highlight);
+  }
+  form input, form textarea {
+    border-radius: 12px;
+    background: rgba(255,255,255,0.03);
+    border-color: rgba(255,255,255,0.09);
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.35);
+    transition: border-color 0.25s, box-shadow 0.25s, background 0.25s;
+  }
+  form input:focus, form textarea:focus {
+    background: rgba(255,255,255,0.05);
+    border-color: rgba(0,229,160,0.6);
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.35), 0 0 0 4px rgba(0,229,160,0.12);
+  }
+
+  footer { border-top-color: rgba(255,255,255,0.06); background: rgba(0,0,0,0.25); }
+
+  /* Smoother reveal */
+  .fade-up { transition: opacity 0.8s cubic-bezier(.2,.7,.2,1), transform 0.8s cubic-bezier(.2,.7,.2,1); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .fade-up, .project-card, .skill-card, .btn-primary, form button { transition: none; }
+    .btn-primary::after, form button::after { display: none; }
+  }
