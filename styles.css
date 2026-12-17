@@ -893,3 +893,38 @@
     .fade-up, .project-card, .skill-card, .btn-primary, form button { transition: none; }
     .btn-primary::after, form button::after { display: none; }
   }
+
+/* ─── CUSTOM CURSOR ───
+   Only on devices with a real mouse (script adds .has-cursor). Touch screens keep the default. */
+.cursor-dot, .cursor-ring {
+  position: fixed; top: 0; left: 0; z-index: 10000;
+  pointer-events: none; border-radius: 50%;
+  opacity: 0; will-change: transform;
+}
+.cursor-dot {
+  width: 8px; height: 8px; margin: -4px 0 0 -4px;
+  background: var(--accent);
+  box-shadow: 0 0 10px var(--accent), 0 0 22px rgba(0,229,160,0.45);
+  transition: opacity .25s, width .2s, height .2s, margin .2s;
+}
+.cursor-ring {
+  width: 36px; height: 36px; margin: -18px 0 0 -18px;
+  border: 1.5px solid rgba(0,229,160,0.55);
+  background: rgba(0,229,160,0.03);
+  transition: opacity .25s, width .25s ease, height .25s ease, margin .25s ease,
+              background .25s, border-color .25s;
+}
+html.has-cursor.cursor-visible .cursor-dot,
+html.has-cursor.cursor-visible .cursor-ring { opacity: 1; }
+html.has-cursor, html.has-cursor * { cursor: none !important; }
+html.has-cursor input, html.has-cursor textarea, html.has-cursor select { cursor: text !important; }
+html.has-cursor.cursor-hover .cursor-ring {
+  width: 60px; height: 60px; margin: -30px 0 0 -30px;
+  background: rgba(0,229,160,0.08); border-color: rgba(0,229,160,0.9);
+}
+html.has-cursor.cursor-hover .cursor-dot { width: 4px; height: 4px; margin: -2px 0 0 -2px; }
+html.has-cursor.cursor-down .cursor-ring {
+  width: 24px; height: 24px; margin: -12px 0 0 -12px; background: rgba(0,229,160,0.18);
+}
+html.has-cursor.cursor-text .cursor-dot,
+html.has-cursor.cursor-text .cursor-ring { opacity: 0; }

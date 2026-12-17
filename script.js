@@ -55,3 +55,43 @@
         CONTACT_EMAIL + '">' + CONTACT_EMAIL + '</a>.', true);
     }
   }
+
+// ─── CUSTOM CURSOR ───
+// Glowing dot + trailing ring. Mouse/trackpad devices only; touch keeps the default.
+(function () {
+  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  const root = document.documentElement;
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const dot = document.createElement('div');
+  const ring = document.createElement('div');
+  dot.className = 'cursor-dot';
+  ring.className = 'cursor-ring';
+  dot.setAttribute('aria-hidden', 'true');
+  ring.setAttribute('aria-hidden', 'true');
+  document.body.append(dot, ring);
+  root.classList.add('has-cursor');
+
+  let mx = -100, my = -100, rx = -100, ry = -100;
+  const HOVER = 'a, button, [role="button"], label, .project-card, .nav-cta';
+  const TEXT = 'input, textarea, select';
+
+  document.addEventListener('mousemove', (e) => {
+    mx = e.clientX; my = e.clientY;
+    dot.style.transform = `translate3d(${mx}px, ${my}px, 0)`;
+    if (!root.classList.contains('cursor-visible')) { rx = mx; ry = my; root.classList.add('cursor-visible'); }
+    const t = e.target;
+    root.classList.toggle('cursor-text', !!t.closest(TEXT));
+    root.classList.toggle('cursor-hover', !t.closest(TEXT) && !!t.closest(HOVER));
+  });
+  document.addEventListener('mousedown', () => root.classList.add('cursor-down'));
+  document.addEventListener('mouseup', () => root.classList.remove('cursor-down'));
+  document.documentElement.addEventListener('mouseleave', () => root.classList.remove('cursor-visible'));
+  document.documentElement.addEventListener('mouseenter', () => root.classList.add('cursor-visible'));
+
+  (function follow() {
+    const k = still ? 1 : 0.18;
+    rx += (mx - rx) * k; ry += (my - ry) * k;
+    ring.style.transform = `translate3d(${rx}px, ${ry}px, 0)`;
+    requestAnimationFrame(follow);
+  })();
+})();
