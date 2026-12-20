@@ -164,11 +164,20 @@ strong { font-weight: 650; }
   border: 1px solid rgba(222,250,241,.26); box-shadow: inset 0 1px 0 rgba(255,255,255,.42), 0 24px 50px -22px rgba(0,0,0,.6);
   -webkit-backdrop-filter: blur(20px) saturate(1.4); backdrop-filter: blur(20px) saturate(1.4);
 }
+.portrait-stat {
+  position: absolute; z-index: 1; top: 1.6rem; right: clamp(-2.5rem, -3vw, -1rem); padding: .9rem 1.3rem 1rem;
+  border-radius: 24px; color: #f1faf7; line-height: 1.2; font-weight: 600; text-align: center;
+  background: linear-gradient(150deg, rgba(222,250,241,.26), rgba(222,250,241,.04) 45%), rgba(18,30,25,.66);
+  border: 1px solid rgba(222,250,241,.26); box-shadow: inset 0 1px 0 rgba(255,255,255,.42), 0 24px 50px -22px rgba(0,0,0,.6);
+  -webkit-backdrop-filter: blur(20px) saturate(1.4); backdrop-filter: blur(20px) saturate(1.4);
+}
+.portrait-stat strong { display: block; font: 800 2.9rem/1 var(--display); letter-spacing: -.04em; color: #5fe0bd; }
 .portrait-card strong { display: block; font: 700 1.2rem/1.2 var(--display); letter-spacing: -.02em; margin-bottom: .25rem; }
 @media (max-width: 860px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
   .portrait > img { max-height: none; }
   .portrait-card { left: 1rem; right: 1rem; bottom: 1rem; max-width: none; }
+  .portrait-stat { top: 1rem; right: 1rem; }
 }
 
 /* Service list on home */
