@@ -1,544 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Shepherd Onoja — Senior DevOps Engineer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
-<link rel="stylesheet" href="project.css" />
-<link rel="icon" type="image/x-icon" href="favicon.ico" />
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
-<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shepherd Onoja — Cloud, DevOps, security and business software</title>
+<meta name="description" content="I move companies to the cloud, automate how they ship, secure what they run, and build the software their teams work in.">
+<link rel="canonical" href="https://shepherdpraise.github.io/">
+<meta property="og:title" content="Shepherd Onoja — Cloud, DevOps, security and business software">
+<meta property="og:description" content="I move companies to the cloud, automate how they ship, secure what they run, and build the software their teams work in.">
+<meta property="og:url" content="https://shepherdpraise.github.io/">
+<meta property="og:image" content="https://shepherdpraise.github.io/assets/photos/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#efe7d6">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14130d">
+<script>try{const t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="styles.css?v=345051a3">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
-<nav>
-  <a href="#home" class="nav-logo">Shepherd<span>.</span></a>
-  <ul class="nav-links">
-    <li><a href="#about">about</a></li>
-    <li><a href="#experience">experience</a></li>
-    <li><a href="#skills">skills</a></li>
-    <li><a href="#projects">projects</a></li>
-    <li><a href="#contact">contact</a></li>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav-bar glass">
+    <a class="logo" href="index.html">Shepherd Onoja</a>
+    <nav class="nav-links" id="menu" aria-label="Main"><a href="services.html">Services</a><a href="work.html">Work</a><a href="story.html">My story</a><a href="writing.html">Writing</a><a href="now.html">Now</a></nav>
+    <button class="theme-btn" type="button" data-mode="auto" aria-label="Change colour theme"><svg class="i-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg><svg class="i-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="i-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><span>Auto</span></button>
+    <a class="btn main" href="index.html#contact">Start a project</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+<main id="main">
+<section class="hero wrap">
+  <div class="hero-text">
+    <h1>Systems you can stop worrying about.</h1>
+    <p class="lead">I'm Shepherd Onoja. I move companies to the cloud, automate how they ship, secure what they run, and build the software their teams work in.</p>
+    <div class="btn-row">
+      <a class="btn main" href="#contact">Start a project</a>
+      <a class="btn" href="work.html">See my work</a>
+    </div>
+  </div>
+  <div class="portrait">
+    <img src="assets/photos/closeup-1400.webp" srcset="assets/photos/closeup-700.webp 700w, assets/photos/closeup-1400.webp 1400w" sizes="(max-width: 860px) 92vw, 42vw" width="1400" height="1750" alt="Shepherd Onoja, seated in a black suit and glasses" fetchpriority="high">
+    <div class="portrait-card"><strong>Open to new work</strong>Projects, contracts and senior roles, remote or in Nigeria.</div>
+  </div>
+</section>
+
+<section class="band wrap" id="services">
+  <div class="band-head"><h2>What I can do for you</h2></div>
+  <ul class="offers glass">
+    <li><a href="services.html#cloud"><h3>Move to the cloud</h3><p>Servers and databases moved between providers, with the data checked before you switch.</p><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+    <li><a href="services.html#devops"><h3>Ship faster</h3><p>Automated pipelines and infrastructure as code, so a release stops being an event.</p><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+    <li><a href="services.html#security"><h3>Secure the network</h3><p>Firewalls, access, email and servers, hardened by someone who also tests how they break.</p><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+    <li><a href="services.html#software"><h3>Build the software</h3><p>Custom systems for work that has outgrown spreadsheets and paper.</p><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
   </ul>
-  <a href="mailto:Shepherd.Praise.Onoja@gmail.com" class="nav-cta">hire me</a>
-  <button class="menu-btn" onclick="document.querySelector('.mobile-menu').classList.toggle('open')">☰</button>
-</nav>
+</section>
 
-<div class="mobile-menu">
-  <a href="#about" onclick="this.closest('.mobile-menu').classList.remove('open')">about</a>
-  <a href="#experience" onclick="this.closest('.mobile-menu').classList.remove('open')">experience</a>
-  <a href="#skills" onclick="this.closest('.mobile-menu').classList.remove('open')">skills</a>
-  <a href="#projects" onclick="this.closest('.mobile-menu').classList.remove('open')">projects</a>
-  <a href="#contact" onclick="this.closest('.mobile-menu').classList.remove('open')">contact</a>
-</div>
-
-<!-- HERO -->
-<section id="home">
-  <div class="hero-left fade-up">
-    <div class="hero-eyebrow">open to new opportunities</div>
-    <h1>
-      Senior DevOps<br>
-      <span class="outline">Engineer &</span><br>
-      Cloud Admin
-    </h1>
-    <p class="hero-desc">
-      I design and operate cloud infrastructure that is secure, automated, and built to last.
-      6+ years across AWS, Azure, GCP — shipping reliable systems for fintech, ISPs, and enterprise clients.
-    </p>
-    <div class="hero-actions">
-      <a href="#projects" class="btn-primary">view my work</a>
-      <a href="#contact" class="btn-ghost">get in touch</a>
-    </div>
+<section class="band wrap" id="projects">
+  <div class="band-head"><h2>Work that shows it</h2><a class="btn" href="work.html">All projects</a></div>
+  <div class="cards">
+    <a class="card glass wide" href="projects/gcp-azure-migration.html"><div class="card-img"><img src="assets/projects/gcp-azure-migration/cover.svg" alt="" width="1200" height="675" loading="lazy"></div><div class="card-body"><h3>GCP to Azure: VMs and databases</h3><p>Virtual machines and their PostgreSQL and SQL Server databases, moved from Google Cloud to Azure.</p><p class="card-fact">Minimal downtime, zero data loss</p></div></a>
+    <a class="card glass" href="projects/mir-platform.html"><div class="card-img"><img src="assets/projects/mir-platform/cover.svg" alt="" width="1200" height="675" loading="lazy"></div><div class="card-body"><h3>Maintenance, inventory and requisition platform</h3><p>A full-stack system that gives a manufacturing plant one place for its machines, spare parts and stores.</p><p class="card-fact">In progress, machines and inventory built</p></div></a>
+    <a class="card glass" href="projects/cloud-migration.html"><div class="card-img"><img src="assets/projects/cloud-migration/cover.svg" alt="" width="1200" height="675" loading="lazy"></div><div class="card-body"><h3>AWS to DigitalOcean migration</h3><p>A full cloud move with a rebuilt Jenkins and Docker delivery pipeline.</p><p class="card-fact">3× more frequent deploys, 75% less downtime</p></div></a>
   </div>
+</section>
 
-  <div class="hero-photo-wrap fade-up" style="transition-delay:0.18s;">
-    <div class="photo-card-back">
-      <img src="standing.jpg" alt="Shepherd Onoja standing" />
-    </div>
-    <div class="photo-card-main">
-      <img src="closeup.jpg" alt="Shepherd Onoja" />
-    </div>
-    <div class="photo-badge">
-      <span class="photo-badge-num">6<span style="color:var(--accent);font-size:1rem;">+</span></span>
-      <span class="photo-badge-label">yrs experience</span>
+<section class="band wrap" id="about">
+  <div class="split">
+    <img src="assets/photos/standing-1400.webp" srcset="assets/photos/standing-700.webp 700w, assets/photos/standing-1400.webp 1400w" sizes="(max-width: 820px) 92vw, 36vw" width="1400" height="1750" alt="Shepherd Onoja standing, buttoning a black suit jacket" loading="lazy">
+    <div>
+      <h2>From the server room to the software</h2>
+      <p class="lead">I started with routers, cables and customer visits. Then came data centres, cloud platforms and delivery pipelines. Now I also build the applications that run on top, and I'm studying for a master's in cybersecurity.</p>
+      <a class="btn" href="story.html">Read my story</a>
     </div>
   </div>
 </section>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="about-grid">
-    <div class="about-text fade-up">
-      <div class="section-label">about me</div>
-      <h2>Infrastructure engineer,<br>cloud architect, problem solver</h2>
-      <p>
-        I'm <strong>Shepherd Praise Onoja</strong>, a Senior DevOps Engineer and Cloud Administrator based in Nigeria,
-        with over 6 years of experience designing and maintaining production infrastructure for startups,
-        fintech companies, and enterprise clients.
-      </p>
-      <p>
-        My work spans the full infrastructure lifecycle — from architecting secure cloud environments on
-        AWS, Azure, and GCP, to automating deployments with Terraform and Ansible, to running
-        Kubernetes clusters at production scale. I'm equally comfortable at the network layer, having
-        designed and managed Cisco enterprise networks, SD-WAN deployments, and VoIP systems.
-      </p>
-      <p>
-        I'm currently pursuing a <strong>MIT Cybersecurity</strong> postgraduate at Miva Open University, and hold
-        the <strong>ISC2 Certified in Cybersecurity</strong> credential. I combine operational depth with a security-first mindset.
-      </p>
-      <div class="about-focus">
-        <div class="focus-item">CI/CD pipeline design with Jenkins, GitHub Actions, and Docker</div>
-        <div class="focus-item">Infrastructure as Code with Terraform and Ansible</div>
-        <div class="focus-item">Kubernetes orchestration and container management</div>
-        <div class="focus-item">Enterprise Cisco networking, firewalls, and SD-WAN</div>
-        <div class="focus-item">Security hardening — SSL/TLS, IAM, DNS, compliance</div>
-      </div>
-    </div>
-
-    <div class="stats-aside">
-      <div class="stat-card fade-up" style="transition-delay:0.08s;">
-        <div class="stat-card-num">6<span>+</span></div>
-        <div class="stat-card-label">Years of experience</div>
-      </div>
-      <div class="stat-card fade-up" style="transition-delay:0.14s;">
-        <div class="stat-card-num">99<span>.9%</span></div>
-        <div class="stat-card-label">Uptime delivered</div>
-      </div>
-      <div class="stat-card fade-up" style="transition-delay:0.2s;">
-        <div class="stat-card-num">80<span>%</span></div>
-        <div class="stat-card-label">Manual effort cut by automation</div>
-      </div>
-      <div class="cert-card fade-up" style="transition-delay:0.26s;">
-        <div class="cert-card-title">Certifications</div>
-        <ul class="cert-list">
-          <li>Certified in Cybersecurity — ISC2 (2025)</li>
-          <li>IT Security Specialist — LinkedIn Learning</li>
-          <li>Network Admin: Core Skills — LinkedIn Learning</li>
-          <li>Windows Server 2022 — LinkedIn Learning</li>
-          <li>Career Essentials in Sys Admin — Microsoft</li>
-          <li>Complete Networking Fundamentals — Udemy</li>
-          <li>Intro to IT & Cybersecurity — Cybrary</li>
-        </ul>
-      </div>
-    </div>
-  </div>
+<section class="band wrap" id="writing">
+  <div class="band-head"><h2>Notes from the work</h2><a class="btn" href="writing.html">All writing</a></div>
+  <ul class="posts glass"><li><a href="writing/moving-a-database-between-clouds.html"><div><h3>Moving a database between clouds without losing sleep</h3><p>The copy is the easy part. These are the decisions that make the switch a quiet one.</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="writing/permissions-are-data.html"><div><h3>Permissions are data, not code</h3><p>Why I let administrators edit who can do what, and the one change I never let them make.</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li></ul>
 </section>
 
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="section-label">work history</div>
-  <h2>Where I've built things</h2>
-  <div class="exp-list">
-
-    <div class="exp-item fade-up">
-      <div class="exp-meta">
-        <div class="exp-period">Sep 2024 – Present</div>
-        <div class="exp-type">Full-time · On-site</div>
-      </div>
-      <div class="exp-body">
-        <div class="exp-role">Senior Project Engineer</div>
-        <div class="exp-company">Alfa O&amp;O Ventures</div>
-        <ul class="exp-bullets">
-          <li>Designed and deployed enterprise-grade <strong>Cisco network infrastructure</strong> (routers, switches, ASA/Firepower firewalls, ISE) with ISO 27001 and NIST compliance.</li>
-          <li>Managed on-premises servers (Windows &amp; Linux) including <strong>Active Directory, DNS, DHCP</strong>, and virtualization via VMware ESXi and Proxmox.</li>
-          <li>Administered <strong>Azure, Azure AD, Microsoft 365, and Zoho One</strong> with user provisioning, policy enforcement, and hybrid integrations.</li>
-          <li>Led <strong>SD-WAN and VoIP (CUCM)</strong> deployments, improving communication reliability and reducing costs across multi-site environments.</li>
-        </ul>
-        <div class="exp-tags">
-          <span class="exp-tag">Cisco</span><span class="exp-tag">Azure AD</span><span class="exp-tag">VMware ESXi</span><span class="exp-tag">Proxmox</span><span class="exp-tag">Microsoft 365</span><span class="exp-tag">SD-WAN</span><span class="exp-tag">CUCM</span>
-        </div>
+<section class="band wrap" id="contact">
+  <div class="contact">
+    <div>
+      <h2>Tell me what you need</h2>
+      <p class="lead">A migration, a system to build, a network to secure, or a senior role to fill. Write a few lines and I'll reply by email.</p>
+      <div class="ways">
+        <a href="mailto:Shepherd.Praise.Onoja@gmail.com">Shepherd.Praise.Onoja@gmail.com</a>
+        <a href="tel:+2348122914627">+234 812 291 4627</a>
+        <a href="https://www.linkedin.com/in/shepherd-onoja" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
-
-    <div class="exp-item fade-up">
-      <div class="exp-meta">
-        <div class="exp-period">Sep 2024 – Aug 2025</div>
-        <div class="exp-type">Contract · Remote</div>
-      </div>
-      <div class="exp-body">
-        <div class="exp-role">SysAdmin | DevOps Engineer</div>
-        <div class="exp-company">Squaremetre (buysquaremetre.com)</div>
-        <ul class="exp-bullets">
-          <li>Designed and maintained <strong>Jenkins CI/CD pipelines</strong>, improving deployment speed and reducing production issues by over 70%.</li>
-          <li>Deployed containerized apps with <strong>Docker and Kubernetes</strong>, achieving 99.9% uptime across environments.</li>
-          <li>Automated infrastructure with <strong>Terraform, Ansible, and shell scripting</strong>, cutting manual effort by over 80% and reducing config drift.</li>
-          <li>Implemented monitoring with <strong>Prometheus, Grafana, and Datadog</strong>, improving incident response time significantly.</li>
-        </ul>
-        <div class="exp-tags">
-          <span class="exp-tag">Jenkins</span><span class="exp-tag">Kubernetes</span><span class="exp-tag">Terraform</span><span class="exp-tag">Ansible</span><span class="exp-tag">Prometheus</span><span class="exp-tag">Grafana</span><span class="exp-tag">Datadog</span>
+    <form class="glass" onsubmit="handleSubmit(event)">
+      <fieldset>
+        <legend>What is this about?</legend>
+        <div class="choices">
+          <label><input type="radio" name="topic" value="Project" checked><span>A project</span></label>
+          <label><input type="radio" name="topic" value="Role"><span>A role</span></label>
+          <label><input type="radio" name="topic" value="General"><span>Something else</span></label>
         </div>
-      </div>
-    </div>
-
-    <div class="exp-item fade-up">
-      <div class="exp-meta">
-        <div class="exp-period">Jan 2024 – Aug 2025</div>
-        <div class="exp-type">Contract · Remote</div>
-      </div>
-      <div class="exp-body">
-        <div class="exp-role">SysAdmin | DevOps Engineer</div>
-        <div class="exp-company">Beampay (usebeampay.com)</div>
-        <ul class="exp-bullets">
-          <li>Led migration of services from <strong>AWS to DigitalOcean</strong>, improving performance and achieving significant reduction in operational costs.</li>
-          <li>Engineered a <strong>Jenkins + Docker CI/CD pipeline</strong> that increased deployment frequency by 3× and reduced downtime by 75%.</li>
-          <li>Implemented IaC with <strong>Terraform and Ansible</strong> to automate infrastructure provisioning and enforce configuration consistency.</li>
-        </ul>
-        <div class="exp-tags">
-          <span class="exp-tag">AWS</span><span class="exp-tag">DigitalOcean</span><span class="exp-tag">Jenkins</span><span class="exp-tag">Docker</span><span class="exp-tag">Terraform</span><span class="exp-tag">Kubernetes</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="exp-item fade-up">
-      <div class="exp-meta">
-        <div class="exp-period">Dec 2023 – Nov 2024</div>
-        <div class="exp-type">Full-time · Hybrid</div>
-      </div>
-      <div class="exp-body">
-        <div class="exp-role">SysAdmin | DevOps Engineer</div>
-        <div class="exp-company">HUIOSPAY LIMITED (huiospay.com)</div>
-        <ul class="exp-bullets">
-          <li>Administered cloud infrastructure across <strong>AWS, DigitalOcean, Render, and LeaseWeb</strong> for high availability and performance.</li>
-          <li>Reduced spam/phishing incidents by <strong>50%</strong> through advanced email security (DMARC, SPF, DKIM) and firewall hardening.</li>
-          <li>Led migration from <strong>Google Workspace to Microsoft 365</strong> with minimal disruption to business operations.</li>
-          <li>Tripled deployment frequency and cut downtime 75% via a <strong>Jenkins + Docker CI/CD pipeline</strong>.</li>
-        </ul>
-        <div class="exp-tags">
-          <span class="exp-tag">AWS</span><span class="exp-tag">DMARC/SPF/DKIM</span><span class="exp-tag">Microsoft 365</span><span class="exp-tag">Jenkins</span><span class="exp-tag">Docker</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="exp-item fade-up">
-      <div class="exp-meta">
-        <div class="exp-period">Jan 2023 – Nov 2023</div>
-        <div class="exp-type">Full-time</div>
-      </div>
-      <div class="exp-body">
-        <div class="exp-role">Technical Manager | Network Admin | SysAdmin</div>
-        <div class="exp-company">Dotmac Technologies (dotmac.ng)</div>
-        <ul class="exp-bullets">
-          <li>Led the Network Operations Team, reducing incident response time by <strong>20%</strong> through effective routing, switching, and security resolution.</li>
-          <li>Managed the System Administration Team, delivering a <strong>15% reduction</strong> in server and local network downtime.</li>
-          <li>Directed Technical Support, achieving a <strong>40% increase</strong> in customer satisfaction ratings.</li>
-        </ul>
-        <div class="exp-tags">
-          <span class="exp-tag">Network Ops</span><span class="exp-tag">SysAdmin</span><span class="exp-tag">Firewall</span><span class="exp-tag">Domain Management</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="exp-item fade-up">
-      <div class="exp-meta">
-        <div class="exp-period">Jan 2022 – Dec 2022</div>
-        <div class="exp-type">Full-time</div>
-      </div>
-      <div class="exp-body">
-        <div class="exp-role">Network Engineer | Server Maintenance</div>
-        <div class="exp-company">Suburban Fiber Company (suburbanfiberco.com)</div>
-        <ul class="exp-bullets">
-          <li>Administered guest Wi-Fi server infrastructure and improved network stability by <strong>20%</strong> through router and ONT configurations at business locations.</li>
-          <li>Reduced unresolved customer complaints by <strong>30%</strong> through on-site troubleshooting visits.</li>
-          <li>Designed network solutions for new locations using <strong>Microsoft Visio</strong>, increasing network reliability and scalability by 30%.</li>
-        </ul>
-        <div class="exp-tags">
-          <span class="exp-tag">Wi-Fi</span><span class="exp-tag">Cloud4wi</span><span class="exp-tag">ONT</span><span class="exp-tag">Microsoft Visio</span><span class="exp-tag">Captive Portal</span>
-        </div>
-      </div>
-    </div>
-
+      </fieldset>
+      <label class="field"><span>Your name</span><input type="text" name="name" autocomplete="name" required></label>
+      <label class="field"><span>Your email</span><input type="email" name="email" autocomplete="email" required></label>
+      <label class="field"><span>Your message</span><textarea name="message" required></textarea></label>
+      <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn main" type="submit">Send message</button>
+      <div id="form-status" role="status" aria-live="polite"></div>
+    </form>
   </div>
 </section>
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="section-label">technical skills</div>
-  <h2>Tools of the trade</h2>
-  <div class="skills-grid">
-    <div class="skill-card fade-up">
-      <div class="skill-category">Cloud Platforms</div>
-      <div class="skill-tags">
-        <span class="skill-tag">AWS</span>
-        <span class="skill-tag">Azure</span>
-        <span class="skill-tag">Google Cloud</span>
-        <span class="skill-tag">DigitalOcean</span>
-        <span class="skill-tag">Render</span>
-        <span class="skill-tag">LeaseWeb</span>
-      </div>
-    </div>
-    <div class="skill-card fade-up" style="transition-delay:0.05s;">
-      <div class="skill-category">Containers & Orchestration</div>
-      <div class="skill-tags">
-        <span class="skill-tag">Docker</span>
-        <span class="skill-tag">Kubernetes</span>
-        <span class="skill-tag">Docker Compose</span>
-        <span class="skill-tag">Nginx</span>
-        <span class="skill-tag">PM2</span>
-      </div>
-    </div>
-    <div class="skill-card fade-up" style="transition-delay:0.1s;">
-      <div class="skill-category">CI/CD & Automation</div>
-      <div class="skill-tags">
-        <span class="skill-tag">Jenkins</span>
-        <span class="skill-tag">GitHub Actions</span>
-        <span class="skill-tag">Terraform</span>
-        <span class="skill-tag">Ansible</span>
-        <span class="skill-tag">Bash Scripting</span>
-        <span class="skill-tag">Python</span>
-      </div>
-    </div>
-    <div class="skill-card fade-up" style="transition-delay:0.15s;">
-      <div class="skill-category">Monitoring & Observability</div>
-      <div class="skill-tags">
-        <span class="skill-tag">Prometheus</span>
-        <span class="skill-tag">Grafana</span>
-        <span class="skill-tag">Datadog</span>
-        <span class="skill-tag">SolarWinds</span>
-        <span class="skill-tag">Wireshark</span>
-      </div>
-    </div>
-    <div class="skill-card fade-up" style="transition-delay:0.2s;">
-      <div class="skill-category">Networking & Security</div>
-      <div class="skill-tags">
-        <span class="skill-tag">Cisco (Routers / Switches)</span>
-        <span class="skill-tag">ASA / Firepower</span>
-        <span class="skill-tag">SD-WAN</span>
-        <span class="skill-tag">VoIP / CUCM</span>
-        <span class="skill-tag">DNS / DMARC / SPF</span>
-        <span class="skill-tag">SSL/TLS</span>
-        <span class="skill-tag">IAM</span>
-      </div>
-    </div>
-    <div class="skill-card fade-up" style="transition-delay:0.25s;">
-      <div class="skill-category">Systems & Virtualisation</div>
-      <div class="skill-tags">
-        <span class="skill-tag">Linux (Ubuntu)</span>
-        <span class="skill-tag">Windows Server</span>
-        <span class="skill-tag">Active Directory</span>
-        <span class="skill-tag">VMware ESXi</span>
-        <span class="skill-tag">Proxmox</span>
-        <span class="skill-tag">Microsoft 365</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="section-label">selected projects</div>
-  <h2>Things I've built</h2>
-  <div class="projects-grid">
-
-    <div class="project-card fade-up">
-      <a href="projects/mir-platform.html" class="project-cover" tabindex="-1" aria-hidden="true"><img src="assets/projects/mir-platform/cover.svg" alt="" loading="lazy" width="1200" height="675" /></a>
-      <div class="project-num">01</div>
-      <div class="project-title"><a href="projects/mir-platform.html">Maintenance, Inventory &amp; Requisition Platform</a></div>
-      <div class="project-desc">
-        Designing and building a full-stack system for running plant maintenance. Machines, spare parts, stores inventory, roles and the audit trail are live; faults and requisitions with approval workflows are next. A typed API, configurable role-based permissions and server-enforced workflow rules underpin it.
-      </div>
-      <div class="project-metric">In progress · full-stack · typed API</div>
-      <div class="project-footer">
-        <div class="project-stack">
-          <span class="stack-tag">NestJS</span>
-          <span class="stack-tag">PostgreSQL</span>
-          <span class="stack-tag">Prisma</span>
-          <span class="stack-tag">React</span>
-          <span class="stack-tag">Docker</span>
-        </div>
-        <div class="project-links"><a href="projects/mir-platform.html" class="project-link case-link">case study</a></div>
-      </div>
-    </div>
-
-    <div class="project-card fade-up" style="transition-delay:0.08s;">
-      <a href="projects/factory-erp.html" class="project-cover" tabindex="-1" aria-hidden="true"><img src="assets/projects/factory-erp/cover.svg" alt="" loading="lazy" width="1200" height="675" /></a>
-      <div class="project-num">02</div>
-      <div class="project-title"><a href="projects/factory-erp.html">Factory Production ERP — Ground-Up Rebuild</a></div>
-      <div class="project-desc">
-        Rebuilding a manufacturer's production management system from scratch, covering order intake, CAD (DXF) drawing validation and CNC cut planning, cutting schedules, factory-floor execution, inventory, and dispatch. Taking over from an inherited codebase, with a focus on reliable data migration and a cleaner architecture.
-      </div>
-      <div class="project-metric">In progress · 2026</div>
-      <div class="project-footer">
-        <div class="project-stack">
-          <span class="stack-tag">ERP</span>
-          <span class="stack-tag">DXF / CNC</span>
-          <span class="stack-tag">Data Migration</span>
-          <span class="stack-tag">Inventory</span>
-        </div>
-        <div class="project-links"><a href="projects/factory-erp.html" class="project-link case-link">case study</a></div>
-      </div>
-    </div>
-
-    <div class="project-card fade-up" style="transition-delay:0.16s;">
-      <a href="projects/forensics-lab.html" class="project-cover" tabindex="-1" aria-hidden="true"><img src="assets/projects/forensics-lab/cover.svg" alt="" loading="lazy" width="1200" height="675" /></a>
-      <div class="project-num">03</div>
-      <div class="project-title"><a href="projects/forensics-lab.html">SecureBank — Attack Simulation &amp; Forensic Investigation</a></div>
-      <div class="project-desc">
-        Ran a full investigation in an isolated virtual lab: attacked a deliberately vulnerable banking app, then collected and hashed the evidence with chain of custody, correlated the logs in ELK, rebuilt the incident timeline, and mapped every finding to the OWASP Top 10.
-      </div>
-      <div class="project-metric">14 vulnerabilities · 33 evidence items · MSc lab</div>
-      <div class="project-footer">
-        <div class="project-stack">
-          <span class="stack-tag">Kali Linux</span>
-          <span class="stack-tag">OWASP ZAP</span>
-          <span class="stack-tag">ELK</span>
-          <span class="stack-tag">Python</span>
-        </div>
-        <div class="project-links"><a href="projects/forensics-lab.html" class="project-link case-link">case study</a></div>
-      </div>
-    </div>
-
-    <div class="project-card fade-up" style="transition-delay:0.24s;">
-      <a href="projects/payslate.html" class="project-cover" tabindex="-1" aria-hidden="true"><img src="assets/projects/payslate/cover.svg" alt="" loading="lazy" width="1200" height="675" /></a>
-      <div class="project-num">04</div>
-      <div class="project-title"><a href="projects/payslate.html">Payslate — Fintech Deployment Automation</a></div>
-      <div class="project-desc">
-        Led DevOps for Payslate (payslate.com.ng), a payment collection app. Established CI/CD pipelines for rapid iteration, conducted PCI DSS, OWASP, and NDPR security assessments, and hardened the Linux server infrastructure against unauthorized access.
-      </div>
-      <div class="project-metric">PCI DSS · OWASP · NDPR compliant</div>
-      <div class="project-footer">
-        <div class="project-stack">
-          <span class="stack-tag">CI/CD</span>
-          <span class="stack-tag">Linux</span>
-          <span class="stack-tag">Security Audit</span>
-        </div>
-        <div class="project-links"><a href="projects/payslate.html" class="project-link case-link">case study</a> <a href="https://payslate.com.ng" target="_blank" class="project-link">View site</a></div>
-      </div>
-    </div>
-
-    <div class="project-card fade-up" style="transition-delay:0.08s;">
-      <a href="projects/aws-multi-tier.html" class="project-cover" tabindex="-1" aria-hidden="true"><img src="assets/projects/aws-multi-tier/cover.svg" alt="" loading="lazy" width="1200" height="675" /></a>
-      <div class="project-num">05</div>
-      <div class="project-title"><a href="projects/aws-multi-tier.html">AWS Multi-Tier Architecture</a></div>
-      <div class="project-desc">
-        Architected and deployed secure, scalable applications on AWS using best practices across compute, storage, networking, and databases. Designed VPCs with public/private subnets, Elastic Load Balancing, S3 static hosting, and fine-grained IAM with MFA enforcement.
-      </div>
-      <div class="project-metric">↑ Scalable · secure · cost-monitored</div>
-      <div class="project-footer">
-        <div class="project-stack">
-          <span class="stack-tag">AWS EC2</span>
-          <span class="stack-tag">VPC</span>
-          <span class="stack-tag">S3</span>
-          <span class="stack-tag">IAM</span>
-          <span class="stack-tag">ELB</span>
-        </div>
-        <div class="project-links"><a href="projects/aws-multi-tier.html" class="project-link case-link">case study</a></div>
-      </div>
-    </div>
-
-    <div class="project-card fade-up" style="transition-delay:0.16s;">
-      <a href="projects/dotmac-server-room.html" class="project-cover" tabindex="-1" aria-hidden="true"><img src="assets/projects/dotmac-server-room/cover.svg" alt="" loading="lazy" width="1200" height="675" /></a>
-      <div class="project-num">06</div>
-      <div class="project-title"><a href="projects/dotmac-server-room.html">Dotmac Server Room Setup</a></div>
-      <div class="project-desc">
-        Directed end-to-end physical and logical infrastructure setup — physical rack installation, access control systems, network gear configuration, servers, and data protection. Ensured full compliance with industry standards from day one.
-      </div>
-      <div class="project-metric">Enterprise-grade from the ground up</div>
-      <div class="project-footer">
-        <div class="project-stack">
-          <span class="stack-tag">Physical Infra</span>
-          <span class="stack-tag">Network Config</span>
-          <span class="stack-tag">Access Control</span>
-        </div>
-        <div class="project-links"><a href="projects/dotmac-server-room.html" class="project-link case-link">case study</a> <a href="https://dotmac.ng" target="_blank" class="project-link">View company</a></div>
-      </div>
-    </div>
-
-    <div class="project-card fade-up" style="transition-delay:0.24s;">
-      <a href="projects/cloud-migration.html" class="project-cover" tabindex="-1" aria-hidden="true"><img src="assets/projects/cloud-migration/cover.svg" alt="" loading="lazy" width="1200" height="675" /></a>
-      <div class="project-num">07</div>
-      <div class="project-title"><a href="projects/cloud-migration.html">AWS to DigitalOcean Migration</a></div>
-      <div class="project-desc">
-        Led a full cloud migration from AWS to DigitalOcean — improving performance and significantly cutting operational costs. Rebuilt CI/CD pipelines with Jenkins and Docker, achieving a 3× increase in deployment frequency and 75% reduction in downtime.
-      </div>
-      <div class="project-metric">3× faster deploys · ↓75% downtime</div>
-      <div class="project-footer">
-        <div class="project-stack">
-          <span class="stack-tag">AWS</span>
-          <span class="stack-tag">DigitalOcean</span>
-          <span class="stack-tag">Jenkins</span>
-          <span class="stack-tag">Docker</span>
-        </div>
-        <div class="project-links"><a href="projects/cloud-migration.html" class="project-link case-link">case study</a></div>
-      </div>
-    </div>
-
-    <div class="project-card fade-up" style="transition-delay:0.08s;">
-      <a href="projects/gcp-azure-migration.html" class="project-cover" tabindex="-1" aria-hidden="true"><img src="assets/projects/gcp-azure-migration/cover.svg" alt="" loading="lazy" width="1200" height="675" /></a>
-      <div class="project-num">08</div>
-      <div class="project-title"><a href="projects/gcp-azure-migration.html">GCP to Azure Migration — VMs &amp; Databases</a></div>
-      <div class="project-desc">
-        Migrated virtual machines and PostgreSQL and SQL Server databases from GCP to Azure. Built the target environment with Terraform, moved VMs with Azure Migrate and databases with Azure DMS and native dump &amp; restore, then cut over with minimal downtime and no data loss.
-      </div>
-      <div class="project-metric">Minimal downtime · zero data loss</div>
-      <div class="project-footer">
-        <div class="project-stack">
-          <span class="stack-tag">GCP</span>
-          <span class="stack-tag">Azure</span>
-          <span class="stack-tag">Terraform</span>
-          <span class="stack-tag">PostgreSQL</span>
-          <span class="stack-tag">SQL Server</span>
-        </div>
-        <div class="project-links"><a href="projects/gcp-azure-migration.html" class="project-link case-link">case study</a></div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="contact-inner">
-    <div class="section-label">get in touch</div>
-    <h2>Let's work together</h2>
-    <div class="contact-wrapper">
-      <div class="contact-text fade-up">
-        <p>
-          I'm open to Senior DevOps, SRE, Cloud Infrastructure, and Network Engineering roles —
-          full-time, contract, or project-based. If you need someone who can own infrastructure
-          end-to-end, I'd love to hear from you.
-        </p>
-        <div class="contact-links">
-          <a href="mailto:Shepherd.Praise.Onoja@gmail.com" class="contact-link">
-            <span class="contact-link-icon">✉</span>
-            Shepherd.Praise.Onoja@gmail.com
-          </a>
-          <a href="tel:+2348122914627" class="contact-link">
-            <span class="contact-link-icon">☎</span>
-            +234 812 291 4627
-          </a>
-          <a href="https://www.linkedin.com/in/shepherd-onoja" target="_blank" class="contact-link">
-            <span class="contact-link-icon">in</span>
-            linkedin.com/in/shepherd-onoja
-          </a>
-          <a href="https://github.com/ShepherdPraise" target="_blank" class="contact-link">
-            <span class="contact-link-icon">⌥</span>
-            github.com/ShepherdPraise
-          </a>
-        </div>
-      </div>
-
-      <form class="fade-up" style="transition-delay:0.1s;" onsubmit="handleSubmit(event)">
-        <input type="text" name="name" placeholder="Your name" required />
-        <input type="email" name="email" placeholder="Your email" required />
-        <textarea name="message" placeholder="Tell me about your project or role..." required></textarea>
-        <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
-        <button type="submit">send message →</button>
-        <div id="form-status" role="status" aria-live="polite"></div>
-      </form>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
+</main>
 <footer>
-  <div class="footer-name">Shepherd Praise Onoja<span>.</span></div>
-  <div class="footer-copy">© 2025 — Senior DevOps Engineer · Nigeria</div>
+  <div class="wrap">
+    <p>© 2026 Shepherd Onoja, Nigeria</p>
+    <ul>
+      <li><a href="mailto:Shepherd.Praise.Onoja@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/shepherd-onoja" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/ShepherdPraise" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
 </footer>
-
-<script src="script.js"></script>
+<script src="script.js?v=c46c2917"></script>
 </body>
 </html>

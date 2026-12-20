@@ -1,0 +1,13 @@
+<!--{"title":"Permissions are data, not code","description":"Why I let administrators edit who can do what, and the one change I never let them make.","date":"2026-12-20","shown":"December 2026","order":2,"nav":"writing"}-->
+<p>Most business software starts with a line like "if the user is a manager, show the button". It works until the first customer says their supervisors should see it too, except on Fridays, and not the prices.</p>
+<p>In the <a href="../projects/mir-platform.html">maintenance platform</a> I'm building for a manufacturing plant, technicians, supervisors, storekeepers and department heads all need different things. I didn't want each change of mind to need a new release.</p>
+<h2>Put the rules in a table</h2>
+<p>The platform has seven starting roles and a grid: roles on one side, actions on the other. The code never asks "is this person a manager?". It asks "may this person approve a request?" and looks up the answer. An administrator can change the grid, and it applies on the next request.</p>
+<h2>Check on the server, every time</h2>
+<p>Hiding a button is good manners, not security. The same request can be sent without the button. So the server checks every action, and the screen only reflects what the server would say anyway.</p>
+<p>The same goes for sensitive fields. If someone isn't cleared to see costs, the server removes the cost from the response. It isn't sent and then hidden.</p>
+<h2>Guard the last key</h2>
+<p>An editable grid creates a new risk: an administrator can lock everyone out, including themselves. So one rule does live in the code. Any change that would leave nobody able to manage users or roles is refused.</p>
+<h2>Keep a record nobody can edit</h2>
+<p>If permissions can change, you need to know who changed them. Every change is written to an audit log that can only be added to. The database enforces that itself, so a bug in the application can't quietly rewrite history.</p>
+<p>It takes a little longer to build this way. But the next time someone asks whether supervisors can see the report, the answer is a tick in a box.</p>

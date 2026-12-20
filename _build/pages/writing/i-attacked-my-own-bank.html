@@ -1,0 +1,12 @@
+<!--{"title":"I attacked my own bank, then investigated it","description":"Three lessons from a forensics lab, useful to anyone who runs a web application.","date":"2026-12-20","shown":"December 2026","order":1,"nav":"writing"}-->
+<p>For my master's, I set up a deliberately vulnerable banking app called SecureBank in a sealed virtual lab. First I attacked it. Then I put on the other hat and investigated what had happened, using only the evidence left behind.</p>
+<p>No real bank, customer or money was involved. The lessons are real enough.</p>
+<h2>Logs only help if you collected them first</h2>
+<p>I worked through 9,995 log events and flagged 1,032 of them. That was possible because logging was set up and running before the attack started. Turning logging on after an incident tells you about the clean-up, not the break-in.</p>
+<p>If you do one thing this week, send your application and server logs somewhere the application itself can't delete them.</p>
+<h2>Old mistakes still do the damage</h2>
+<p>The review found 14 vulnerabilities. The two most serious were SQL injection and command injection, which both come from the same habit: treating what a visitor types as something to run. Neither is new. Both are prevented by well-known, unglamorous practices, such as parameterised queries and never passing user input to a shell.</p>
+<h2>"I couldn't prove it" is a finding</h2>
+<p>The code was open to command injection, but the app redirected my test before it reached the vulnerable part. So the report calls that attack inconclusive. It's tempting to round up. But an investigation is only worth something if the reader can trust the parts you're sure about, and they can only do that if you're honest about the rest.</p>
+<p>The same discipline applied to the evidence. All 33 items were hashed when they were collected, so anyone can check that nothing changed afterwards.</p>
+<p>You can see how the lab was built in the <a href="../projects/forensics-lab.html">full case study</a>.</p>

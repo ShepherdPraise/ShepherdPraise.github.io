@@ -1,0 +1,21 @@
+<!--{"title":"Moving a database between clouds without losing sleep","description":"The copy is the easy part. These are the decisions that make the switch a quiet one.","date":"2026-12-20","shown":"December 2026","order":3,"nav":"writing"}-->
+<p>Moving a virtual machine is mostly a logistics problem. Moving a database is a trust problem. People will forgive a page that loads slowly for an hour. They won't forgive a missing payment.</p>
+<p>I've moved PostgreSQL and SQL Server databases from Google Cloud to Azure, and this is the order I'd recommend to anyone about to do it.</p>
+<h2>Decide how much downtime is acceptable</h2>
+<p>Ask this first, because the answer picks the tool. If the business can pause for an evening, a native dump and restore is simple and easy to reason about. If it can't, you need a migration service that copies the data and keeps copying changes until you switch.</p>
+<p>Don't reach for the complicated option by default. A small database that can be offline for twenty minutes doesn't need continuous replication.</p>
+<h2>Build the new home before you move in</h2>
+<p>Create the target environment as code. Network rules, backups, users and monitoring should exist and be reviewed before any data arrives. It also means you can destroy it and start again after a rehearsal, which you will want to do.</p>
+<h2>Rehearse with real volumes</h2>
+<p>A test with a hundred rows proves the commands work. A test with a full copy tells you how long it takes, which extensions are missing, and which permissions nobody wrote down. Time every step, because those timings become your plan for the day.</p>
+<h2>Agree what "correct" means</h2>
+<p>Choose the checks before the move, not after. Good ones are:</p>
+<ul>
+  <li>row counts for every table</li>
+  <li>totals for columns that matter, such as balances</li>
+  <li>the next value of every sequence or identity column</li>
+  <li>a few real tasks done by someone who uses the system</li>
+</ul>
+<p>Sequences deserve the mention. The data can be perfect and the first new record still fail because the counter restarted.</p>
+<h2>Keep the way back open</h2>
+<p>Leave the old database untouched and read-only until you're sure. Write down the point after which going back means losing new data, and who decides. If you know that before you start, the switch is a checklist. If you don't, it's an argument at midnight.</p>
