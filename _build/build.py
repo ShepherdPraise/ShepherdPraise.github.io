@@ -42,7 +42,7 @@ def load(path):
 def card(slug, wide=False):
     title, summary, fact = PROJECTS[slug]
     return (f'<a class="card glass{" wide" if wide else ""}" href="projects/{slug}.html">'
-            f'<div class="card-img"><img src="assets/projects/{slug}/cover.svg" alt="" width="1200" height="675" loading="lazy"></div>'
+            f'<div class="card-img"><img src="assets/projects/{slug}/cover.svg?v={version(f'assets/projects/{slug}/cover.svg')}" alt="" width="1200" height="675" loading="lazy"></div>'
             f'<div class="card-body"><h3>{escape(title)}</h3><p>{escape(summary)}</p><p class="card-fact">{escape(fact)}</p></div></a>')
 
 
@@ -85,8 +85,8 @@ def page(rel, meta, body):
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}assets/photos/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#efe7d6">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14130d">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f0f6f3">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080c0b">
 <script>try{{const t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
